@@ -2243,6 +2243,183 @@ h1, h2, h3, p {
   text-align: center;
 }
 
+/* =========================================================
+   Responsive Breakpoints (PC / Tablet / Mobile) — Student UI
+   ========================================================= */
+
+/* PC (960px+): GuestView 2-column layout */
+@media (min-width: 960px) {
+  .guest-shell {
+    max-width: 1080px;
+    display: grid;
+    grid-template-columns: 400px 1fr;
+    gap: 20px;
+    align-items: start;
+  }
+
+  .guest-header,
+  .guest-poll-banner,
+  .guest-spotlight-banner,
+  .composer-card {
+    grid-column: 1;
+  }
+
+  .guest-feed {
+    grid-column: 2;
+    grid-row: 1 / span 6;
+  }
+}
+
+/* Tablet (641px ~ 959px) */
+@media (min-width: 641px) and (max-width: 959px) {
+  .guest-shell {
+    max-width: 720px;
+  }
+
+  .landing-container.student-only {
+    max-width: 660px;
+  }
+}
+
+/* Mobile (<= 640px) */
+@media (max-width: 640px) {
+  .proto-navbar-inner {
+    padding: 8px 12px;
+    gap: 8px;
+  }
+
+  .nav-left-group {
+    gap: 8px;
+  }
+
+  .nav-tabs {
+    width: 100%;
+    order: 3;
+  }
+
+  .nav-tabs .nav-tab {
+    flex: 1;
+    text-align: center;
+    padding: 7px 8px;
+    font-size: 0.82rem;
+  }
+
+  .app-main {
+    padding: 16px 12px 88px;
+  }
+
+  .landing-hero {
+    padding: 8px 0 4px;
+    gap: 10px;
+  }
+
+  .landing-hero h1 {
+    font-size: 1.75rem;
+  }
+
+  .landing-subtitle {
+    font-size: 0.92rem;
+  }
+
+  .landing-card {
+    padding: 18px 14px;
+    gap: 12px;
+  }
+
+  .rounded-list-item {
+    padding: 11px 12px;
+  }
+
+  .guest-shell {
+    max-width: 100%;
+    gap: 12px;
+    padding-bottom: 92px;
+  }
+
+  .guest-header {
+    padding: 14px;
+  }
+
+  .guest-header-top {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .guest-header-top .custom-select {
+    width: 100%;
+  }
+
+  .guest-header-top .custom-select-trigger {
+    width: 100%;
+  }
+
+  .guest-header-top .custom-select-menu {
+    left: 0;
+    right: 0;
+  }
+
+  .composer-options .custom-select {
+    width: 100%;
+  }
+
+  .composer-options .custom-select-trigger {
+    width: 100%;
+  }
+
+  .composer-options .custom-select-menu {
+    left: 0;
+    right: 0;
+    max-width: 100%;
+  }
+
+  .composer-submit-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .composer-submit-row .btn {
+    width: 100%;
+  }
+
+  .q-card {
+    padding: 12px;
+    gap: 10px;
+  }
+
+  .q-card-body {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .pace-dock {
+    bottom: 10px;
+    width: calc(100% - 16px);
+  }
+
+  .pace-dock-inner {
+    border-radius: 18px;
+    padding: 8px;
+    padding-bottom: max(8px, env(safe-area-inset-bottom));
+  }
+
+  .pace-dock-label {
+    display: none;
+  }
+
+  .pace-btn-group {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+  }
+
+  .pace-btn {
+    justify-content: center;
+    padding: 8px 4px;
+    font-size: 0.78rem;
+  }
+}
+
 .qr-print-title {
   font-weight: 700;
   font-size: 1rem;
